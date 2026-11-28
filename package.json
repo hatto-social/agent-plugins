@@ -1,0 +1,27 @@
+{
+  "name": "hatto",
+  "version": "0.1.0",
+  "description": "Agent skills for Hatto Social: build and check Anki-compatible decks with the hatto-card CLI",
+  "keywords": [
+    "pi-package",
+    "anki",
+    "deck",
+    "hatto",
+    "hatto-card",
+    "apkg"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  },
+  "files": [
+    "plugin.json",
+    ".claude-plugin",
+    ".cursor-plugin",
+    ".codex-plugin",
+    ".agents",
+    "skills"
+  ],
+  "repository": "https://github.com/hatto-social/agent-plugins"
+}

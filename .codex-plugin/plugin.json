@@ -1,0 +1,32 @@
+{
+  "name": "hatto",
+  "version": "0.1.0",
+  "description": "Agent skills for Hatto Social: build and check Anki-compatible decks with the hatto-card CLI",
+  "author": {
+    "name": "hatto-social",
+    "url": "https://github.com/hatto-social"
+  },
+  "repository": "https://github.com/hatto-social/agent-plugins",
+  "keywords": [
+    "anki",
+    "deck",
+    "hatto",
+    "hatto-card",
+    "apkg"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Hatto",
+    "shortDescription": "Agent skills for Hatto Social: build and check Anki-compatible decks with the hatto-card CLI",
+    "longDescription": "One skill for the hatto-card CLI: write a provisional deck file, append notes, validate the file, export an apkg for one deck and its subdecks, and inspect an existing apkg through Stage E.",
+    "developerName": "hatto-social",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "/hatto-card"
+    ],
+    "brandColor": "#3B82F6"
+  }
+}

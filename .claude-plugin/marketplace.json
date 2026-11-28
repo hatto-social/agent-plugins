@@ -1,0 +1,15 @@
+{
+  "name": "agent-plugins",
+  "description": "Agent skills for Hatto Social: build and check Anki-compatible decks with the hatto-card CLI",
+  "owner": {
+    "name": "hatto-social"
+  },
+  "plugins": [
+    {
+      "name": "hatto",
+      "source": "./",
+      "description": "Agent skills for Hatto Social: build and check Anki-compatible decks with the hatto-card CLI",
+      "version": "0.1.0"
+    }
+  ]
+}

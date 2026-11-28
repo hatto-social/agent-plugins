@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hatto",
+  "version": "0.1.0",
+  "description": "Agent skills for Hatto Social: build and check Anki-compatible decks with the hatto-card CLI",
+  "author": {
+    "name": "hatto-social",
+    "url": "https://github.com/hatto-social"
+  },
+  "repository": "https://github.com/hatto-social/agent-plugins",
+  "keywords": [
+    "anki",
+    "deck",
+    "hatto",
+    "hatto-card",
+    "apkg"
+  ]
+}
